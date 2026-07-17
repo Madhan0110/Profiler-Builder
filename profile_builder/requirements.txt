@@ -1,0 +1,10 @@
+# Search (free, no API key)
+ddgs>=9.0.0
+
+# Scraping / clean text extraction
+requests>=2.31.0
+trafilatura>=1.8.0
+beautifulsoup4>=4.12.0
+
+# Optional: only needed if you set ANTHROPIC_API_KEY to use the Anthropic backend
+anthropic>=0.34.0
